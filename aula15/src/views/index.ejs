@@ -1,0 +1,17 @@
+<%- include('includes/head'); %>
+
+  <h1>
+    <%= titulo %>
+
+    <% numeros.forEach(num => { %>
+      <%= num %> <br>
+    <% });%>
+  </h1>
+  <section>
+    <form action="/" method="POST">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <label>Cliente</label> <input type="text" name="Cliente">
+      <button>Submit</button>
+    </form>
+  </section>
+<%- include('includes/footer'); %>
